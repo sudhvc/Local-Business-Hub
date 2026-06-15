@@ -1,0 +1,494 @@
+Build a complete premium full-stack website for a local sweet shop called "Mithas Sweet House". The website should feel premium, festive, modern, trustworthy, and conversion-focused while remaining lightweight and mobile-friendly.
+
+PRIMARY OBJECTIVE:
+
+Create a modern sweet shop website where customers can:
+
+* Browse sweets
+* Place orders online
+* Create accounts
+* Manage their profile
+* Track their orders
+* Leave reviews
+* Contact the shop easily
+
+Create an admin system where the owner can:
+
+* Manage menu items
+* Manage gallery
+* Manage customer reviews
+* View and manage customer orders
+* Edit website details
+* Update map location
+* Control website content without coding knowledge
+
+DESIGN REQUIREMENTS:
+
+Overall Style:
+
+* Premium Indian sweet shop aesthetic
+* Rich festive appearance
+* Minimal but luxurious
+* Mobile-first responsive design
+* Fast loading performance
+* Clean visual hierarchy
+* Elegant typography
+
+Color Palette:
+
+Primary Colors:
+
+* Premium Red (#A60F1B style tones)
+* Golden Yellow (#E8B923 style tones)
+
+Secondary:
+
+* Cream backgrounds
+* Soft white sections
+* Dark text for readability
+
+Visual Style:
+
+* Smooth animations
+* Modern card designs
+* Rounded corners
+* Soft shadows
+* Hover effects
+* Premium spacing
+* Glassmorphism where appropriate
+* Consistent component design
+* Modern buttons with hover transitions
+
+ANIMATIONS:
+
+Add:
+
+* Smooth page transitions
+* Scroll reveal animations
+* Fade animations
+* Hero text animations
+* Card hover lift effects
+* Smooth navbar transitions
+* Button hover animations
+* Loading skeletons
+* Toast notifications
+* Micro interactions
+
+Avoid excessive animations that reduce performance.
+
+HERO SECTION:
+
+Create a premium hero section including:
+
+* Large high-quality sweets background image
+* Dark overlay for readability
+* Animated heading
+* Shop tagline
+* Call-to-action buttons:
+
+  * Order Now
+  * Explore Menu
+  * Contact Us
+  * WhatsApp
+
+Include:
+
+* Floating decorative elements
+* Smooth scroll indicator
+* Premium typography
+* Layered design
+
+NAVIGATION:
+
+Sticky responsive navbar:
+
+Desktop:
+
+* Home
+* Menu
+* Gallery
+* About
+* Contact
+* Login/Register
+
+Mobile:
+
+* Hamburger menu
+* Smooth open/close transitions
+
+Include:
+
+* Sticky behavior
+* Active section indicator
+* Smooth scrolling
+
+PAGES REQUIRED:
+
+HOME PAGE:
+
+Sections:
+
+1. Hero Section
+2. Best Sellers
+3. Why Choose Us
+4. Featured Sweets
+5. Customer Reviews
+6. Gallery Preview
+7. Mini Order CTA
+8. Shop Statistics
+9. Contact Preview
+10. Google Maps Preview
+11. Footer
+
+MENU PAGE:
+
+Features:
+
+* Categories
+* Search
+* Filtering
+* Sweet cards
+* Add to order
+* Quantity selector
+* Pricing
+* Images
+* Bestseller tags
+* Quick view modal
+
+GALLERY PAGE:
+
+Include:
+
+* Masonry layout
+* Category filters
+* Lightbox viewer
+* Lazy loaded images
+* Smooth image transitions
+
+ABOUT PAGE:
+
+Include:
+
+* Shop story
+* Experience timeline
+* Values section
+* Family business presentation
+* Premium presentation style
+
+CONTACT PAGE:
+
+Include:
+
+* Contact form
+* Address
+* Phone
+* WhatsApp button
+* Google Maps embed
+* Operating hours
+* Social media links
+
+AUTHENTICATION SYSTEM:
+
+Customer Authentication:
+
+* Register
+* Login
+* Logout
+* Forgot Password
+* Password reset
+* Email verification
+
+Security:
+
+* Protected routes
+* Session management
+* Validation
+
+CUSTOMER PROFILE SYSTEM:
+
+Customer Dashboard should display:
+
+Profile:
+
+* Name
+* Email
+* Phone
+* Address
+* Profile picture
+
+Orders:
+
+* Current orders
+* Previous orders
+* Order history
+* Order status
+
+Customer Permissions:
+
+Customer can:
+
+* View own data only
+* Edit profile
+* Edit own pending orders
+* Cancel own pending orders
+* Track order progress
+
+Customer cannot:
+
+* Access other customers data
+* Access admin features
+* Modify completed orders
+
+ORDER MANAGEMENT SYSTEM:
+
+Ordering Flow:
+
+Customer:
+
+1. Select sweets
+2. Add quantity
+3. Add notes
+4. Submit order
+5. Receive confirmation message
+6. Receive unique order ID
+7. Track status
+
+Order Status System:
+
+* Pending
+* Confirmed
+* Preparing
+* Ready
+* Delivered
+* Cancelled
+
+After successful order:
+
+Display:
+
+"Your order has been successfully placed."
+
+Show:
+
+* Order ID
+* Estimated response message
+* Continue browsing button
+
+REVIEWS SYSTEM:
+
+Customer Review Form:
+
+Fields:
+
+* Name
+* Rating
+* Message
+
+Features:
+
+* Star ratings
+* Spam prevention
+* Review moderation
+* Review approval workflow
+
+Admin can:
+
+* Approve reviews
+* Delete reviews
+* Hide reviews
+
+ADMIN PANEL:
+
+Admin Login:
+
+Secure authentication.
+
+Dashboard Includes:
+
+* Total Orders
+* Revenue estimate
+* Reviews count
+* Total customers
+* Menu items count
+
+ADMIN FEATURES:
+
+Menu Management:
+
+* Add sweets
+* Edit sweets
+* Delete sweets
+* Upload images
+* Change pricing
+
+Gallery Management:
+
+* Upload photos
+* Remove photos
+* Reorder gallery
+
+Order Management:
+
+* View all orders
+* Search orders
+* Update status
+* Cancel orders
+* Delete orders
+
+Customer Management:
+
+* View customer profiles
+* Search customers
+* View order history
+
+Review Management:
+
+* Approve reviews
+* Remove reviews
+
+Website Management:
+
+Admin should edit:
+
+* Hero image
+* Contact info
+* Google Maps link
+* Social links
+* About section
+* Shop details
+
+GOOGLE MAP SYSTEM:
+
+Contact page should include:
+
+* Embedded map
+* Click to open map
+* Editable by admin
+* Store map URL in database
+
+DATABASE:
+
+Use Firebase.
+
+Collections:
+
+users
+
+* id
+* role
+* name
+* email
+* phone
+
+orders
+
+* orderId
+* customerId
+* items
+* total
+* notes
+* status
+
+menuItems
+
+* image
+* name
+* category
+* price
+
+reviews
+
+* customerId
+* rating
+* text
+* approved
+
+gallery
+
+* imageURL
+
+settings
+
+* heroImage
+* contactInfo
+* mapURL
+
+FIREBASE SERVICES:
+
+Use:
+
+* Firebase Authentication
+* Firestore Database
+* Firebase Storage
+
+SECURITY:
+
+Implement:
+
+* Role-based access control
+* Firestore rules
+* Input validation
+* Sanitization
+* Protected routes
+* Authentication guards
+
+SEO:
+
+Add:
+
+* Semantic HTML
+* Meta tags
+* Structured data
+* Open Graph tags
+* Image optimization
+* Sitemap
+* Fast loading
+
+TECH STACK:
+
+Frontend:
+
+* HTML
+* CSS
+* JavaScript
+
+Backend:
+
+* Firebase
+
+Hosting:
+
+* Netlify or Vercel
+
+PERFORMANCE:
+
+* Lazy loading
+* Optimized images
+* Minified assets
+* Fast loading
+* Responsive
+
+OUTPUT REQUIREMENTS:
+
+Generate:
+
+1. Folder Structure
+2. Full Frontend
+3. Firebase Setup
+4. Firestore Rules
+5. Authentication System
+6. Admin Panel
+7. Deployment Steps
+8. Reusable Components
+9. Testing Checklist
+10. Comments in code
+11. Production Ready Structure
+
+Code Quality:
+
+* Modular
+* Clean
+* Maintainable
+* Scalable
+* Reusable
+* Well documented

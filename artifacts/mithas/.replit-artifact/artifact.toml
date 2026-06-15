@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Mithas Sweet House"
+version = "1.0.0"
+id = "artifacts/mithas"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22950
+
+[services.development]
+run = "pnpm --filter @workspace/mithas run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mithas", "run", "build" ]
+publicDir = "artifacts/mithas/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22950"
+BASE_PATH = "/"
